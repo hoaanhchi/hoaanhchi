@@ -1,4 +1,4 @@
-![Velvet Pear · A rabbit in headphones typing at a turquoise computer](assets/velvet-pear.webp)
+![Velvet Pear · A rabbit in headphones typing at a turquoise computer](assets/velvet-pear.png)
 
 <p align="center">
   <b>Hi, I’m Velvet Pear 🍐</b><br>
