@@ -22,6 +22,6 @@ My signature appeared in **125 of 133** available proofs. The other 8 proofs did
 **Code I’m reading** · [My fork of Reth](https://github.com/hoaanhchi/reth), an Ethereum execution client written in Rust.
 
 <p align="center">
-  <a href="https://x.com/hoanhchi"><img src="assets/x.svg" alt="X @hoanhchi"></a>
-  <a href="https://t.me/hoanhchi"><img src="assets/telegram.svg" alt="Telegram @hoanhchi"></a>
+  <a href="https://x.com/hoaanhchi"><img src="assets/x.svg" alt="X @hoaanhchi"></a>
+  <a href="https://t.me/hoaanhchi"><img src="assets/telegram.svg" alt="Telegram @hoaanhchi"></a>
 </p>
