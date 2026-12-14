@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Hi, I’m Velvet Pear 🍐</b><br>
-  I run a FLOP testnet validator. I like to follow a strange number in my logs all the way back to the block.
+  I run validators, chase curious little mysteries in my logs, and enjoy figuring out what happens behind every block. 🍐
 </p>
 
 ### How I checked 180 blocks for my signature
