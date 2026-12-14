@@ -1,0 +1,27 @@
+![Velvet Pear · A rabbit in headphones typing at a turquoise computer](assets/velvet-pear.webp)
+
+<p align="center">
+  <b>Hi, I’m Velvet Pear 🍐</b><br>
+  I run a FLOP testnet validator. I like to follow a strange number in my logs all the way back to the block.
+</p>
+
+### How I checked 180 blocks for my signature
+
+*Validator notebook · 11 December 2026*
+
+Across six Aleph committee sessions, I found my signature 125 times. That left **55 gaps**. Had I really missed that many?
+
+<a href="notes/aleph.md"><img src="assets/proof-sample.svg" width="100%" alt="180 samples grouped by outcome. 125 signatures present, 8 absent and 47 proofs unavailable."></a>
+
+My signature appeared in **125 of 133** available proofs. The other 8 proofs didn’t include it. For the remaining 47 samples, my node returned no proof, so I left them out of the calculation.
+
+[See the six sessions in my notebook →](notes/aleph.md)
+
+---
+
+**Code I’m reading** · [My fork of Reth](https://github.com/hoaanhchi/reth), an Ethereum execution client written in Rust.
+
+<p align="center">
+  <a href="https://x.com/hoanhchi"><img src="assets/x.svg" alt="X @hoanhchi"></a>
+  <a href="https://t.me/hoanhchi"><img src="assets/telegram.svg" alt="Telegram @hoanhchi"></a>
+</p>
